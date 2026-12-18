@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://chasemaneuver.github.io/sitemap.xml
